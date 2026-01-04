@@ -1,0 +1,14 @@
+# Log files
+backend/server.log
+
+# Python virtual environment
+venv/
+*.pyc
+__pycache__/
+
+# Node.js dependencies
+node_modules/
+npm-debug.log
+
+# Verification artifacts
+/home/jules/verification/
